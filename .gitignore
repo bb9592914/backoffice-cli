@@ -1,0 +1,29 @@
+# Binaries
+mycli
+main
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+
+# Local config / secrets
+.env
+*.local.env
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage and build artifacts
+*.out
+coverage.txt
+dist/
+build/
